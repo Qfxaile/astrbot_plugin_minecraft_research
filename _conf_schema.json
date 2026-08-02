@@ -1,0 +1,40 @@
+{
+  "enabled_group_ids": {
+    "description": "启用小小夏助手的群号",
+    "type": "list",
+    "items": {
+      "type": "string"
+    },
+    "default": [],
+    "hint": "填写 QQ 群号。留空时插件不会对任何会话注入人格，三个检索工具也会拒绝执行。"
+  },
+  "enforce_plain_text": {
+    "description": "强制将目标群的 LLM 回复转换为 QQ 纯文本",
+    "type": "bool",
+    "default": true,
+    "hint": "移除常见 Markdown 标记，并关闭消息链的 Markdown 发送模式。"
+  },
+  "allowed_domains": {
+    "description": "允许读取正文的官方资料域名",
+    "type": "list",
+    "items": {
+      "type": "string"
+    },
+    "default": [
+      "minecraft.wiki",
+      "modrinth.com",
+      "curseforge.com",
+      "github.com",
+      "raw.githubusercontent.com",
+      "readthedocs.io",
+      "gitbook.io",
+      "github.io",
+      "docs.minecraftforge.net",
+      "docs.neoforged.net",
+      "docs.fabricmc.net",
+      "feed-the-beast.com",
+      "teamcofh.com"
+    ],
+    "hint": "仅添加模组作者或整合包官方项目页明确链接的文档域名。支持其子域名。"
+  }
+}

@@ -1,0 +1,45 @@
+[project]
+name = "astrbot-plugin-minecraft-research"
+version = "0.1.0"
+description = "Evidence-first Minecraft research tools for AstrBot"
+requires-python = ">=3.12"
+dependencies = [
+  "aiohttp>=3.11.18,<4",
+]
+
+[dependency-groups]
+dev = [
+  "astrbot>=4.26.3,<5",
+  "pytest>=8.4.1,<9",
+  "pytest-asyncio>=1.1.0,<2",
+  "ruff==0.15.22",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", ".."]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = [
+  "F",
+  "W",
+  "E",
+  "ASYNC",
+  "C4",
+  "Q",
+  "I",
+  "UP",
+]
+ignore = [
+  "E501",
+  "ASYNC230",
+  "ASYNC240",
+]

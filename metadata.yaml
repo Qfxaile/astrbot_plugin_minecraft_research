@@ -1,0 +1,5 @@
+name: astrbot_plugin_minecraft_research
+desc: 按群启用小小夏 Minecraft 助手，自动读取 Wiki 与官方资料正文并输出 QQ 纯文本回复。
+version: v0.1.0
+author: Qfxaile
+repo: ""
