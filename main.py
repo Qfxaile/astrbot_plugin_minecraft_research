@@ -61,6 +61,9 @@ class MinecraftResearchPlugin(Star):
             req: 可变的 LLM 请求。
         """
         if not self._is_enabled_group(event):
+            if req.func_tool is not None:
+                for tool_name in PLUGIN_TOOL_NAMES:
+                    req.func_tool.remove_tool(tool_name)
             return
 
         if PLUGIN_PROMPT_MARKER not in (req.system_prompt or ""):
